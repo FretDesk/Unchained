@@ -1,18 +1,25 @@
-# FretDesk Backstage Unchained 2.1.1
+# FretDesk Backstage Unchained 2.1.6
 
 **Bring your own song library to Stage Tour on Steam for Windows.** Unchained adds local custom songs and shared song selection in private parties to the Backstage QoL tools.
 
 > [!WARNING]
 > **Crossplay does not work.** Both players need Stage Tour on Steam for Windows, the same version of Unchained and their own matching copies of each custom song.
 
-**[Download Unchained 2.1.1 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v2.1.1/FretDesk-Backstage-Unchained-2.1.1-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v2.1.1) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
+**[Download Unchained 2.1.6 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v2.1.6/FretDesk-Backstage-Unchained-2.1.6-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v2.1.6) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
 
 ## Set up your library
 
 1. Run the Steam game once and close it. Extract the full Windows ZIP to a new folder outside Stage Tour and open **FretDeskBackstage.exe**. In Backstage, use **Choose game folder** to select the folder containing `StageTour.exe`. In Steam, **Manage → Browse local files** opens the correct installation.
 2. With the game closed, choose **Install / Repair**. Open **Custom songs → Song folders**.
 3. Drag in a library folder, paste a path or browse the drives. Choose **Add folder** and **Save folders**. Backstage links to the songs where you keep them.
-4. Launch from Backstage. Open **Quickplay → Find → Instruments** to select the parts your band needs. Drums and Vocals together show only songs with both parts. Choose **Apply changes** or go Back to refresh once. **Clear instruments** keeps the other filters.
+4. Launch from Backstage. Open **Quickplay → Find → Instruments** and check each part you need. Choose **Drums** and **Vocals** together to see only charts with both parts. **Clear required instruments** keeps your other filters.
+
+## Quickplay in 2.1.6
+
+- Select **Search...** beside **Find Songs**, type a search and choose **Done**. **Sort By → Best accuracy** puts your highest percentages first.
+- Tap **Find** again, press **Select**, or choose **Confirm** at the top to apply your changes. On the main Find panel, **red Back** clears filters. In a private party, the shared library still applies.
+- On the song list, press **Select** for **Options**. **Random in Section** picks from the highlighted group. **Random** picks from all matching songs.
+- Hold **Find**, strum to a section and release to jump. Song names, artists and headings can use installed Windows fonts for characters missing from the game’s fonts.
 
 ## Play with a friend
 
@@ -22,10 +29,10 @@ Start with the included **Signal Check** chart. The shared filter passed a simul
 
 ## What else is included
 
-- Hold **Find** and strum to jump between section headers. Supported color tags appear on custom song headers. **Random match** respects your active filters.
+- Supported color tags appear on custom song headers.
 - Open **Controllers** and **Soundcheck** to choose an instrument profile and test it. **Keybinds** lets you edit Menu and Gameplay controls.
 - In **Statistics**, review local Quickplay history and timing. In **Settings → Mod**, tune instrument response, customize your highway or adjust vocal Octane options. Press **F1** in Backstage for the full guide.
-- In **Updates**, startup notifications are enabled by default. Automatic installation is optional. Unchained checks this repository for updates. Both players should keep the same version.
+- To update, close Stage Tour and Keybinds and choose **Backstage → Updates → Check now → Update to 2.1.6**. Startup notifications are on by default. Automatic installation is optional. Both players should use the same Unchained version.
 
 ## Troubleshooting
 
@@ -37,7 +44,7 @@ The public package uses Stage Tour’s standard characters. It includes no perso
 
 | What you want | Where to go |
 | --- | --- |
-| Custom songs and private parties with matching libraries | [Unchained 2.1.1](https://github.com/FretDesk/Unchained/releases/tag/unchained-v2.1.1) |
+| Custom songs and private parties with matching libraries | [Unchained 2.1.6](https://github.com/FretDesk/Unchained/releases/tag/unchained-v2.1.6) |
 | The built-in catalog with Quickplay search, statistics and highway options | [Backstage QoL](https://github.com/FretDesk/FretDesk) |
 | A controller mapper that leaves the game installation alone | [FretDesk Standalone](https://github.com/FretDesk/Standalone) |
 
