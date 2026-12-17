@@ -1,4 +1,4 @@
-# FretDesk Backstage Unchained 2.1.6 · 92 controller profiles
+# FretDesk Backstage Unchained 2.1.8 · 92 controller profiles
 
 Open **Backstage → Controllers** with Stage Tour closed. Match the output mode Windows receives, select **Turn on** and check **Soundcheck**. Start the game with **Play Stage Tour**. Choose **Turn off** and restart to remove a profile.
 
