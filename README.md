@@ -1,19 +1,17 @@
-# FretDesk Backstage Unchained 3.1.1
+# FretDesk Backstage Unchained 3.1.2
 
 **Bring your own song library to Stage Tour on Steam for Windows.** Unchained adds local custom songs and shared song selection in private parties to the Backstage QoL tools.
 
 > [!WARNING]
 > **Crossplay does not work.** Both players need Stage Tour on Steam for Windows, the same version of Unchained and their own matching copies of each custom song.
 
-**[Download Unchained 3.1.1 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v3.1.1/FretDesk-Backstage-Unchained-3.1.1-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.1.1) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
+**[Download Unchained 3.1.2 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v3.1.2/FretDesk-Backstage-Unchained-3.1.2-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.1.2) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
 
-## 3.1.1 · Instrument countdown hotfix
+## 3.1.2 · Private party invite hotfix
 
-Your next note now has a countdown on your own instrument highway or vocal strip. **Lead guitar 13s** means 13 seconds until the next guitar note at your current speed. Each local player’s timer follows their part and difficulty. It accounts for sustains and ignores note times beyond the end of the song.
+Sending an invite from Friends could close Stage Tour before the other player received it. Stage Tour now handles sending and accepting invites directly. Once your friend joins, open Quickplay together to check the shared song count.
 
-Open **Settings → Mod → Instrument countdowns and vocals** to turn it off or change **Minimum break**. The default is 6 seconds. The last three seconds appear in gold.
-
-**Already have Unchained?** Close Stage Tour and Keybinds. In Backstage, choose **Updates → Check now → Update to 3.1.1** on each PC. Your saved library links and settings carry over.
+**Already have Unchained?** Close Stage Tour and Keybinds. In Backstage, choose **Updates → Check now → Update to 3.1.2** on each PC. Your saved library links and settings carry over.
 
 ## Quickplay with friends
 
@@ -49,7 +47,7 @@ In Quickplay, press **Select** on a song to open **Song options**. Load a setlis
 
 ## Play with a friend
 
-1. In Stage Tour, create a **Private** or **Friends Only** party and invite your friend. Both players need Unchained 3.1.1. Open Quickplay and wait for the shared count.
+1. In Stage Tour, create a **Private** or **Friends Only** party and invite your friend. Both players need Unchained 3.1.2. Open Quickplay and wait for the shared count.
 2. Press **Select → Party settings** on the song list. The host can choose one to four songs per player, adjust the final countdown, or choose **Wait for everyone**. Picks alternate each round. For a first Duel, choose **Face-Off** on both PCs and play **Signal Check** on Lead. Match the format, difficulty, speed and modifiers. Submit the song and ready up as usual.
 3. For different instruments, try **Battle**, including guitar against vocals. Choose a power before the song. Two qualifying turns at 90% or better charge it for the next contested turn. With four competitors, **Team Battle** pairs seats 1 and 3 against 2 and 4. Choose **Off** for standard co-op.
 4. During a private song, **Ctrl+R** requests a restart. Afterward, choose **Rematch** in Party settings. Both actions require everyone’s agreement.
@@ -79,7 +77,7 @@ The public package uses Stage Tour’s standard characters. It includes no perso
 
 | What you want | Where to go |
 | --- | --- |
-| Custom songs and private parties with matching libraries | [Unchained 3.1.1](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.1.1) |
+| Custom songs and private parties with matching libraries | [Unchained 3.1.2](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.1.2) |
 | The built-in catalog with Quickplay search, statistics and highway options | [Backstage QoL](https://github.com/FretDesk/FretDesk) |
 | A controller mapper that leaves the game installation alone | [FretDesk Standalone](https://github.com/FretDesk/Standalone) |
 
