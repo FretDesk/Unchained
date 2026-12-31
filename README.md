@@ -1,15 +1,19 @@
-# FretDesk Backstage Unchained 3.0.0
+# FretDesk Backstage Unchained 3.0.1
 
 **Bring your own song library to Stage Tour on Steam for Windows.** Unchained adds local custom songs and shared song selection in private parties to the Backstage QoL tools.
 
 > [!WARNING]
 > **Crossplay does not work.** Both players need Stage Tour on Steam for Windows, the same version of Unchained and their own matching copies of each custom song.
 
-**[Download Unchained 3.0.0 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v3.0.0/FretDesk-Backstage-Unchained-3.0.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.0.0) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
+**[Download Unchained 3.0.1 for Windows x64](https://github.com/FretDesk/Unchained/releases/download/unchained-v3.0.1/FretDesk-Backstage-Unchained-3.0.1-Windows-x64.zip)** · [Release notes and checksum](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.0.1) · [All 92 controller profiles](docs/CONTROLLERS.md) · [Get help](https://github.com/FretDesk/Unchained/issues)
 
-## What’s new in 3.0.0
+## Startup hotfix in 3.0.1
 
-**Already have Unchained?** Close Stage Tour and Keybinds. In Backstage, choose **Updates → Check now → Update to 3.0.0** on each PC. Your saved library links and settings carry over.
+If Stage Tour closed after clicking **Play** in Unchained 3.0.0, install this update. Shared sustains now use the hold state displayed on each local highway.
+
+**Already have Unchained?** Close Stage Tour and Keybinds. In Backstage, choose **Updates → Check now → Update to 3.0.1** on each PC. Your saved library links and settings carry over.
+
+## Duel, setlists and player records
 
 | What you want to do | Where to start |
 | --- | --- |
@@ -29,7 +33,7 @@
 3. Drag in a library folder, paste a path or browse the drives. Choose **Add folder** and **Save folders**. Backstage links to the songs where you keep them.
 4. Launch from Backstage. Open **Quickplay → Find → Instruments** and check each part you need. Choose **Drums** and **Vocals** together to see only charts with both parts. **Clear required instruments** keeps your other filters.
 
-## Quickplay in 3.0.0
+## Quickplay
 
 - Select **Search...** beside **Find Songs**, type a search and choose **Done**. **Sort By → Best accuracy** puts your highest percentages first.
 - Tap **Find** again, press **Select**, or choose **Confirm** at the top to apply your changes. On the main Find panel, **red Back** clears filters. In a private party, the shared library still applies.
@@ -38,7 +42,7 @@
 
 ## Play with a friend
 
-1. In Stage Tour, create a **Private** or **Friends Only** party and invite your friend. Both players need Unchained 3.0.0. Open Quickplay and wait for the shared count.
+1. In Stage Tour, create a **Private** or **Friends Only** party and invite your friend. Both players need Unchained 3.0.1. Open Quickplay and wait for the shared count.
 2. Press **F7**, open **Party** and check the settings. For a first Duel, choose **Face-Off** on both PCs and play **Signal Check** on Lead. Match the format, difficulty, speed and modifiers. Submit the song and ready up as usual.
 3. For different instruments, try **Battle**. With four competitors, **Team Battle** pairs seats 1 and 3 against 2 and 4. Choose **Off** for standard co-op.
 
@@ -65,7 +69,7 @@ The public package uses Stage Tour’s standard characters. It includes no perso
 
 | What you want | Where to go |
 | --- | --- |
-| Custom songs and private parties with matching libraries | [Unchained 3.0.0](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.0.0) |
+| Custom songs and private parties with matching libraries | [Unchained 3.0.1](https://github.com/FretDesk/Unchained/releases/tag/unchained-v3.0.1) |
 | The built-in catalog with Quickplay search, statistics and highway options | [Backstage QoL](https://github.com/FretDesk/FretDesk) |
 | A controller mapper that leaves the game installation alone | [FretDesk Standalone](https://github.com/FretDesk/Standalone) |
 
